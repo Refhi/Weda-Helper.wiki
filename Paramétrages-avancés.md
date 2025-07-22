@@ -1,3 +1,5 @@
+# Catégorisation automatique dans le module "Télécharger des documents"
+
 Il faut que les documents pdf soient en OCR.
 
 Il faut cliquer sur la molette ici :
