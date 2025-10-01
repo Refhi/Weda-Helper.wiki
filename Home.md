@@ -1,19 +1,17 @@
 # Bienvenue sur le Wiki de Weda Helper !
 
-Weda Helper est un outil conçu pour améliorer et simplifier votre workflow quotidien avec Weda. Ce wiki a pour objectif de centraliser toute la documentation, les guides et les astuces utiles pour tirer le meilleur parti de Weda Helper.
+Weda Helper est un outil conçu pour améliorer et simplifier votre workflow quotidien avec Weda.
 
-## 🚀 À propos
+Ce wiki a pour objectif de centraliser toute la documentation, les guides et les astuces utiles pour tirer le meilleur parti de Weda Helper.
 
-- **Référentiel :** [Weda Helper sur GitHub](https://github.com/Refhi/Weda-Helper)
-- **Langages principaux :** JavaScript, HTML
 
 ## 📚 Ce que vous trouverez ici
 
-- Guides d'utilisation
-- FAQ
-- Astuces de configuration
-- Dépannage
-- Notes de version
+- Guides d'utilisation :
+    - [Astuces et bonnes pratiques](./Astuces-et-bonnes-pratiques)
+    - [Paramétrages avancés](./Param%C3%A9trages-avanc%C3%A9s)
+- [Bonnes pratiques pour demander de l’aide](./DemandeAide)
+
 
 ## 📄 Pages utiles à créer
 
