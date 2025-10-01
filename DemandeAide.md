@@ -13,7 +13,7 @@ Le log de Weda-Helper contiens des informations de débogage très importante.
 - cliquez ensuite sur "Console"
 <img width="601" height="237" alt="image" src="https://github.com/user-attachments/assets/f6db2be7-35bd-4ec2-84a3-905a512d9c82" />
 
-- videz le log
+- nettoyez le log (facultatif)
 <img width="568" height="238" alt="image" src="https://github.com/user-attachments/assets/5a59e76d-22b9-425c-ad4d-d9a79494d1ab" />
 
 - déclenchez l’action qui conduit au bug
