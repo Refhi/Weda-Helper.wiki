@@ -21,7 +21,6 @@ N'hésitez pas à enrichir le wiki en cliquant sur les liens ci-dessous pour cr�
 - [Prise en main rapide](./Prise-en-main-rapide)
 - [Fonctionnalités principales](./Fonctionnalites-principales)
 - [Personnalisation](./Personnalisation)
-- [Astuces et bonnes pratiques](./Astuces-et-bonnes-pratiques)
 - [FAQ](./FAQ)
 - [Dépannage](./Depannage)
 - [Contribuer au projet](./Contribuer-au-projet)
