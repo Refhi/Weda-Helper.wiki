@@ -5,7 +5,7 @@ Afin de cerner plus facilement le problème, un des développeur ou simplement u
 Voici comment les obtenir :
 
 # Log de Weda-Helper
-Le log de Weda-Helper contiens des informations de débogage très importante.
+Le log de Weda-Helper contiens des informations de débogage très importantes.
 
 - Faites un clic droit n’importe où dans Weda, puis "Inspecter"
 <img width="601" height="237" alt="image" src="https://github.com/user-attachments/assets/15fc3c51-e61a-4b15-b5fb-dff7f37a6069" />
