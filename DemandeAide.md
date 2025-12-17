@@ -13,6 +13,14 @@ Le log de Weda-Helper contiens des informations de débogage très importantes.
 - cliquez ensuite sur "Console"
 <img width="601" height="237" alt="image" src="https://github.com/user-attachments/assets/f6db2be7-35bd-4ec2-84a3-905a512d9c82" />
 
+- la case preserve log doit être cochée (dans «console settings»)
+
+<img width="312" height="202" alt="Capture d’écran du 2025-12-17 20-57-39" src="https://github.com/user-attachments/assets/5b46f670-979a-4994-a1b9-8ee443ac0278" />
+
+<img width="312" height="202" alt="Capture d’écran du 2025-12-17 20-57-51" src="https://github.com/user-attachments/assets/e3984047-012e-4dc0-b7f3-880f6433a27a" />
+
+
+
 - nettoyez le log (facultatif)
 <img width="568" height="238" alt="image" src="https://github.com/user-attachments/assets/5a59e76d-22b9-425c-ad4d-d9a79494d1ab" />
 
