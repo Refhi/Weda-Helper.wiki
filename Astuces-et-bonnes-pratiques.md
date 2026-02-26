@@ -6,6 +6,7 @@ Cas de non-transmission du montant saisi dans Weda helper au TPE
 
 # Astuce raccourcis
 
-De nombreux utilisateur de weda helper utilise en plus un clavier personnalisé connecté par USB pour parramétré les raccourcis et ne pas avoir a faire des combinaison complexe de clavier. ci dessous vous pouvez voir deux exemples de claviers utilisés (HUION Keydial Mini K20 et Ausla Macro Clavier Mécanique 12 ) uniquement pour les raccourcis : 
+De nombreux utilisateur de Weda Helper utilise en plus un clavier personnalisé connecté par USB ou bien sans fil (bluetooth), paramétré avec les raccourcis. Cela permet ainsi de ne pas avoir à faire des combinaisons complexes de clavier, et de les connaitre par coeur. Ci-dessous vous pouvez voir quelques exemples de claviers utilisés (HUION Keydial Mini K20 et Ausla Macro Clavier Mécanique 12 ) uniquement pour les raccourcis. Les plus basiques sont disponibles pour moins de 20 euros sur des sites de vente en lignes chinois. Une version plus onéreuse mais qui offre bien plus de possibilités : le Stream Deck XL (visible sur la 3e photo, en arrière plan).
 ![clavier 2](https://github.com/user-attachments/assets/ce81e26d-4c26-4d3f-9d18-98b81093c629)
 ![clavier 1](https://github.com/user-attachments/assets/b984fb04-ba14-424d-9fab-9c7007695795)
+![unnamed](https://github.com/user-attachments/assets/89ac1369-1e80-49e4-81bf-ebbb6c741b60)
