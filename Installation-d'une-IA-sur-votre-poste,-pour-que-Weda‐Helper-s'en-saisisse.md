@@ -114,6 +114,10 @@ Choisissez le modèle chargé dans LM Studio.
 
 Laissez vide.
 
+**Nombre de tokens de contexte autorisés**
+
+Indiquez le nombre maximum de tokens de contexte autorisé par le Modèle et LM Studio (c'est facultatif, ça sert juste à avertir si le contexte dépasse le raisonnable)
+
 ---
 
 # Conseils
