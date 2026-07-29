@@ -10,6 +10,7 @@ Ce wiki a pour objectif de centraliser toute la documentation, les guides et les
 - Guides d'utilisation :
     - [Astuces et bonnes pratiques](./Astuces-et-bonnes-pratiques)
     - [Paramétrages avancés](./Param%C3%A9trages-avanc%C3%A9s)
+    - [Installation d'une IA](./Installation-d'une-IA-sur-votre-poste,-pour-que-Weda%E2%80%90Helper-s'en-saisisse)
 - [Bonnes pratiques pour demander de l’aide](./DemandeAide)
 
 
