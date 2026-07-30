@@ -49,56 +49,19 @@ Au premier lancement :
 
 Le téléchargement peut prendre plusieurs minutes selon votre connexion Internet.
 
----
+Cliquez sur "Continue"
 
-# Étape 3 : Charger le modèle
+Laissez "Turn on Developer Mode" inactif et "Start local LLM service on login" actif
 
-Une fois le téléchargement terminé :
+cliquez sur "Continue to LM Studio"
 
-1. Ouvrez l'onglet **Chat**.
-2. Sélectionnez le modèle téléchargé.
-3. Attendez qu'il soit chargé en mémoire.
+Cliquez sur "Developper" dans la colonne de gauche, puis cliquez sur "status : stopped" pour démarrer le serveur.
 
-Vous pouvez vérifier son fonctionnement en lui posant une question.
+Cliquez sur "Serveur settings" et activez "CORS"
 
 ---
 
-# Étape 4 : Activer le serveur OpenAI
-
-Weda-Helper communique avec LM Studio grâce à une interface compatible avec l'API OpenAI.
-
-Dans LM Studio :
-
-1. Ouvrez l'onglet **Developer**.
-2. Cliquez sur **Start Server**.
-
-Par défaut, le serveur écoute sur :
-
-```
-http://localhost:1234/v1
-```
-
-Laissez LM Studio ouvert lorsque vous utilisez Weda-Helper.
-
----
-
-# Étape 5 : Configurer Weda-Helper
-
-Dans les paramètres IA de Weda-Helper :
-
-**Port du modèle d'IA local**
-
-1234
-
-**Nom des modèles d'IA local à utiliser.**
-
-Choisissez le modèle chargé dans LM Studio.
-
-**Clé API**
-
-Laissez vide.
-
-**Nombre de tokens de contexte autorisés**
+**Facultatif : indiquez dans les options le nombre de tokens de contexte autorisés**
 
 Indiquez le nombre maximum de tokens de contexte autorisé par le Modèle et LM Studio (c'est facultatif, ça sert juste à avertir si le contexte dépasse le raisonnable)
 
@@ -108,19 +71,11 @@ Indiquez le nombre maximum de tokens de contexte autorisé par le Modèle et LM 
 
 ## Quel modèle choisir ?
 
-| Mémoire disponible | Modèle conseillé |
-|-------------------|------------------|
-| 8 Go | Qwen3 4B |
-| 16 Go | Qwen3 8B |
-| 32 Go ou plus | Gemma 3 12B ou modèles plus grands |
+pour vos premiers test, celui proposé est en général suffisant.
 
-Les modèles plus volumineux produisent généralement de meilleurs résultats mais nécessitent davantage de mémoire.
+Ensuite fouillez ! Les modèles Qwen sont assez intéressant.
 
----
-
-## Garder LM Studio ouvert
-
-Pour que Weda-Helper puisse utiliser l'IA, LM Studio doit rester ouvert et son serveur doit être démarré.
+Si les réponses sont trop lentes, prenez un modèle + léger... ou utilisez un ordinateur + puissant. Demandez à l’assistant de vous guider si nécessaire ! Bonne exploration !
 
 ---
 
@@ -133,7 +88,7 @@ Vérifiez que :
 - LM Studio est ouvert ;
 - le modèle est chargé ;
 - le serveur est démarré ;
-- l'endpoint est bien :
+- CORS est activé
 
 
 ---
@@ -143,6 +98,12 @@ Vérifiez que :
 Cela signifie généralement que le modèle est trop gros pour votre ordinateur.
 
 Essayez un modèle plus petit (par exemple Qwen3 4B).
+
+
+---
+## Changer de modèle n’a rien changé !
+
+Au-delà du premier lancement, vous devez déclarer manuellement les modèles à utiliser dans les paramètres de Weda-Helper.
 
 ---
 
