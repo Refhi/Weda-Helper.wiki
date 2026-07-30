@@ -33,7 +33,9 @@ Téléchargez LM Studio depuis le site officiel :
 
 https://lmstudio.ai/download
 
-Installez ensuite le logiciel en suivant les étapes de l'assistant d'installation.
+et cliquez sur "Download LM Studio for x"
+
+double-cliquez sur le fichier téléchargé et suivez les étapes de l'assistant d'installation.
 
 ---
 
@@ -42,26 +44,8 @@ Installez ensuite le logiciel en suivant les étapes de l'assistant d'installati
 Au premier lancement :
 
 1. Ouvrez **LM Studio**.
-2. Cliquez sur l'onglet **Discover**.
-3. Recherchez un modèle.
-
-Nous recommandons par exemple :
-
-- **Qwen3 8B Instruct**
-- **Mistral Small 3.2**
-- **Gemma 3 12B** (pour les ordinateurs puissants)
-
-Choisissez une version *Le format **GGUF** est le format standard utilisé par LM Studio. Il est optimisé pour fonctionner directement sur votre ordinateur, sans installation supplémentaire.
-
-Vous verrez également différentes versions (par exemple **Q4_K_M**, **Q5_K_M**, **Q8_0**...) :
-
-- **Q4_K_M** : recommandée dans la plupart des cas (bon compromis entre qualité et vitesse).
-- **Q5_K_M** : un peu plus précise, mais plus gourmande en mémoire.
-- **Q8_0** : excellente qualité, mais nécessite un ordinateur puissant.
-
-En cas de doute, choisissez **Q4_K_M**.*GGUF**.
-
-Cliquez ensuite sur **Download**.
+2. Cliquez sur Get Started
+3. Cliquez sur "Dowload xxxxxx" pour télécharger le modèle recommandé automatiquement. (c’est un bon point de départ, vous pourrez toujours en choisir d’autre par la suite si nécessaire)
 
 Le téléchargement peut prendre plusieurs minutes selon votre connexion Internet.
 
