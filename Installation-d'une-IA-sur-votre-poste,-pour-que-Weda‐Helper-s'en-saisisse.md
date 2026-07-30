@@ -73,7 +73,7 @@ Indiquez le nombre maximum de tokens de contexte autorisé par le Modèle et LM 
 
 pour vos premiers test, celui proposé est en général suffisant.
 
-Ensuite fouillez ! Les modèles Qwen sont assez intéressant.
+Ensuite fouillez ! Les modèles Qwen sont assez intéressant. le Qwen3.5-0.8B-GGUF a l’avantage d’être très léger, mais moins "intelligent" du coup.
 
 Si les réponses sont trop lentes, prenez un modèle + léger... ou utilisez un ordinateur + puissant. Demandez à l’assistant de vous guider si nécessaire ! Bonne exploration !
 
