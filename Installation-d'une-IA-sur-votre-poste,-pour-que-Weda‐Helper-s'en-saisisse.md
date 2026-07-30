@@ -130,3 +130,5 @@ LM Studio fonctionne localement et ne nécessite aucune clé API.
 Oui.
 
 Weda-Helper est compatible avec toute API compatible OpenAI (par exemple Ollama), mais **LM Studio est le logiciel que nous recommandons pour sa simplicité d'utilisation.**
+
+Pour OLLAMA vous devrez vous préoccuper de la taille du contexte à augmenter à 50000+ et activer le CORS pour secure.weda.fr (je vous laisse chercher)
