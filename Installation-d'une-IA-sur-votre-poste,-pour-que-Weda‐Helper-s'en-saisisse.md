@@ -7,8 +7,7 @@ Weda-Helper peut utiliser un modèle d'intelligence artificielle installé direc
 Cette solution présente plusieurs avantages :
 
 - 🔒 Les données restent sur votre ordinateur.
-- ⚡ Les réponses sont rapides.
-- 🌐 Aucune connexion Internet n'est nécessaire une fois le modèle téléchargé.
+- ⚡ Les réponses sont rapides. (dépend de la puissance de l’ordinateur)
 - 💰 Aucun abonnement à une IA en ligne n'est requis.
 
 Pour cela, nous recommandons **LM Studio**, un logiciel gratuit permettant de télécharger et d'exécuter facilement des modèles d'IA.
