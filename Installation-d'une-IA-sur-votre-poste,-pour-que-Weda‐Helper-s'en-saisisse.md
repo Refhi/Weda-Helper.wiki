@@ -55,6 +55,10 @@ Laissez "Turn on Developer Mode" inactif et "Start local LLM service on login" a
 
 cliquez sur "Continue to LM Studio"
 
+cliquez sur le ">" du modèle sélectionné, et augmentez le "context length" à 150 000. *un dossier médical complet à analyser peut faire facilement 65000 tokens, il vaut mieux être large*
+
+Facultatif mais recommandé : reportez la valeur du "context length" dans les options de Weda-Helper pour être averti en cas de dépassement potentiel.
+
 Cliquez sur "Developper" dans la colonne de gauche, puis cliquez sur "status : stopped" pour démarrer le serveur.
 
 Cliquez sur "Serveur settings" et activez "CORS" *nécessaire pour que Weda-Helper ait le droit d’y accéder*
