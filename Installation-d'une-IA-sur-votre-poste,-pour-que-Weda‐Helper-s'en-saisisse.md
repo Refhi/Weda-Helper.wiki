@@ -31,7 +31,7 @@ Avant de commencer, assurez-vous de disposer :
 
 Téléchargez LM Studio depuis le site officiel :
 
-https://lmstudio.ai/
+https://lmstudio.ai/download
 
 Installez ensuite le logiciel en suivant les étapes de l'assistant d'installation.
 
