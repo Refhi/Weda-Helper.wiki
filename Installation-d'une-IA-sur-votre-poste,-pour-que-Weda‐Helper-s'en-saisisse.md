@@ -54,7 +54,7 @@ Laissez "Turn on Developer Mode" inactif et "Start local LLM service on login" a
 
 cliquez sur "Continue to LM Studio"
 
-cliquez sur le ">" du modèle sélectionné, et augmentez le "context length" à 150 000. *un dossier médical complet à analyser peut faire facilement 65000 tokens, il vaut mieux être large*
+cliquez sur le ">" du modèle sélectionné, et augmentez le "context length" à 150 000. *un dossier médical complet à analyser peut faire facilement 65000 tokens, il vaut mieux être large. Mais plus votre requête sera grosse, plus le temps d’analyse peut être important si votre ordinateur n’est pas assez puissant*
 
 Cliquez sur "Developper" dans la colonne de gauche, puis cliquez sur "status : stopped" pour démarrer le serveur.
 
