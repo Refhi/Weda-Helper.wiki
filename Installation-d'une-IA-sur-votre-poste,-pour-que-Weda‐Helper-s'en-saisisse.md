@@ -23,7 +23,7 @@ Avant de commencer, assurez-vous de disposer :
 - d'au moins **16 Go de mémoire RAM** (8 Go minimum pour les petits modèles) ;
 - de quelques dizaines de Go d'espace disque libre.
 
-> **Conseil :** Si votre ordinateur possède une carte graphique NVIDIA récente, les performances seront encore meilleures.
+> **Conseil :** Si votre ordinateur possède une carte graphique récente, les performances seront encore meilleures.
 
 ---
 
@@ -57,13 +57,7 @@ cliquez sur "Continue to LM Studio"
 
 Cliquez sur "Developper" dans la colonne de gauche, puis cliquez sur "status : stopped" pour démarrer le serveur.
 
-Cliquez sur "Serveur settings" et activez "CORS"
-
----
-
-**Facultatif : indiquez dans les options le nombre de tokens de contexte autorisés**
-
-Indiquez le nombre maximum de tokens de contexte autorisé par le Modèle et LM Studio (c'est facultatif, ça sert juste à avertir si le contexte dépasse le raisonnable)
+Cliquez sur "Serveur settings" et activez "CORS" *nécessaire pour que Weda-Helper ait le droit d’y accéder*
 
 ---
 
@@ -75,7 +69,9 @@ pour vos premiers test, celui proposé est en général suffisant.
 
 Ensuite fouillez ! Les modèles Qwen sont assez intéressant. le Qwen3.5-0.8B-GGUF a l’avantage d’être très léger, mais moins "intelligent" du coup.
 
-Si les réponses sont trop lentes, prenez un modèle + léger... ou utilisez un ordinateur + puissant. Demandez à l’assistant de vous guider si nécessaire ! Bonne exploration !
+Si les réponses sont trop lentes, prenez un modèle + léger... ou utilisez un ordinateur + puissant. Demandez à l’assistant de vous guider si nécessaire !
+
+Bonne exploration !
 
 ---
 
@@ -122,10 +118,12 @@ pour supprimer le pont :
 
 `netsh interface portproxy delete v4tov4 listenaddress=127.0.0.1 listenport=1234`
 
+Pensez à ouvrir le Pare-Feu sur le port partagé si nécessaire
+
 ---
 ## Changer de modèle n’a rien changé !
 
-Au-delà du premier lancement, vous devez déclarer manuellement les modèles à utiliser dans les paramètres de Weda-Helper.
+Vérifiez dans la liste des modèles que le nouveau a bien été sélectionné (le ? bleu dans la fenêtre de discussion)
 
 ---
 
@@ -145,6 +143,8 @@ Non.
 
 LM Studio fonctionne localement et ne nécessite aucune clé API.
 
+Le paramètre API est tout de même disponible dans le paramètres de WH pour assurer une large compatibilité avec les outils locaux existants.
+
 ---
 
 ## Puis-je utiliser un autre logiciel ?
@@ -154,3 +154,9 @@ Oui.
 Weda-Helper est compatible avec toute API compatible OpenAI (par exemple Ollama), mais **LM Studio est le logiciel que nous recommandons pour sa simplicité d'utilisation.**
 
 Pour OLLAMA vous devrez vous préoccuper de la taille du contexte à augmenter à 50000+ et activer le CORS pour secure.weda.fr (je vous laisse chercher)
+
+---
+
+## Mon Assistant ne comprend rien à ce que je lui demande ! Je n’ai pas l’impression qu’il accède aux bonnes données !
+
+L’assistant est en Beta, n’hésitez pas à ouvrir un ticket dédié si vous constatez un comportement inattendu. https://github.com/Refhi/Weda-Helper/issues/new/choose
