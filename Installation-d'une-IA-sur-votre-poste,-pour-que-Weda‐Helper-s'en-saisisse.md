@@ -74,6 +74,8 @@ Ensuite fouillez ! Les modèles Qwen sont assez intéressant. le Qwen3.5-0.8B-GG
 
 Si les réponses sont trop lentes, prenez un modèle + léger... ou utilisez un ordinateur + puissant. Demandez à l’assistant de vous guider si nécessaire !
 
+Il existe un site pour vérifier quels modèles sont compatibles avec votre configuration : https://willitrunai.com/ Mais il ne permet pas de savoir quels sont les modèles pertinents sur le plan médical.
+
 Bonne exploration !
 
 ---
