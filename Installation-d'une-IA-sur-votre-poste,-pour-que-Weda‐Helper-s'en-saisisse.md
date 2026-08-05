@@ -32,7 +32,19 @@ Téléchargez LM Studio depuis le site officiel :
 
 https://lmstudio.ai/download
 
-et cliquez sur "Model seach" (dernière icone en bas à gauche)
+Double-cliquez sur le fichier téléchargé et suivez les étapes de l'assistant d'installation.
+
+---
+
+# Étape 2 : Télécharger un modèle
+
+Au premier lancement :
+
+1. Ouvrez **LM Studio**.
+2. Cliquez sur Get Started
+3. Cliquez sur "Dowload xxxxxx" pour télécharger le modèle recommandé automatiquement. (c’est un bon point de départ, vous pourrez toujours en choisir d’autre par la suite si nécessaire)
+
+OU dans LM studio cliquez sur "Model seach" (dernière icone en bas à gauche)
 
 <img width="248" height="43" alt="image" src="https://github.com/user-attachments/assets/f79a3a0e-86f6-4dae-8e81-f97d5fa5feb5" />
 
@@ -40,7 +52,7 @@ Choisissez un modèle:
 
 <img width="700" height="265" alt="image" src="https://github.com/user-attachments/assets/13dcff15-2c5c-4ed4-8eb2-f0182c019c56" />
 
-Les modèles Gemma 4 sont par exemple très efficients. NB: Le nombre de téléchargement est gage de popularité et probablement de qualité.
+Les modèles Gemma 4 sont par exemple très efficients. NB: Le nombre de téléchargements est gage de popularité et probablement de qualité.
 
 Le nombre GB indiqué à droite doit être inférieur au nombre de GB de votre VRAM (carte graphique).
 
@@ -53,20 +65,6 @@ Téléchargez.
 
 <img width="252" height="78" alt="image" src="https://github.com/user-attachments/assets/a7cf4c43-49d7-45aa-9b5f-b3cc00a67dd9" />
 
-double-cliquez sur le fichier téléchargé et suivez les étapes de l'assistant d'installation.
-
-
-
----
-
-# Étape 2 : Télécharger un modèle
-
-Au premier lancement :
-
-1. Ouvrez **LM Studio**.
-2. Cliquez sur Get Started
-3. Cliquez sur "Dowload xxxxxx" pour télécharger le modèle recommandé automatiquement. (c’est un bon point de départ, vous pourrez toujours en choisir d’autre par la suite si nécessaire)
-
 Le téléchargement peut prendre plusieurs minutes selon votre connexion Internet.
 
 Cliquez sur "Continue"
@@ -75,7 +73,7 @@ Laissez "Turn on Developer Mode" inactif et "Start local LLM service on login" a
 
 cliquez sur "Continue to LM Studio"
 
-cliquez sur le ">" du modèle sélectionné, et augmentez le "context length" à 150 000. *un dossier médical complet à analyser peut faire facilement 65000 tokens, il vaut mieux être large. Mais plus votre requête sera grosse, plus le temps d’analyse peut être important si votre ordinateur n’est pas assez puissant*
+# Étape 3 : Chargez un modèle dans LM studio
 
 Cliquez sur "Developper" dans la colonne de gauche, puis cliquez sur "status : stopped" pour démarrer le serveur.
 
@@ -91,6 +89,7 @@ Activez la modification des paramètres:
 
 Augmentez la longueur de contexte. Mais ATTENTION cela augmentera votre consommation de VRAM (GB). Il ne faut pas dépasser la valeur de votre carte graphique.
 <img width="855" height="334" alt="image" src="https://github.com/user-attachments/assets/64a68326-07c9-4029-8fdb-bde64159136b" />
+Augmentez le "context length" à 150 000 (si possible). *un dossier médical complet à analyser peut faire facilement 65000 tokens, il vaut mieux être large. Mais plus votre requête sera grosse, plus le temps d’analyse peut être important si votre ordinateur n’est pas assez puissant*
 
 Tip: vous pouvez activer la quantization qui est un algorythme mathématique qui vous permettra de consommer moins de VRAM sans altérer trop les résultat de votre modèle. Ne descendez pas en dessous de Q8.
 <img width="846" height="155" alt="image" src="https://github.com/user-attachments/assets/c22190a8-652f-424a-badc-68627b39ce68" />
