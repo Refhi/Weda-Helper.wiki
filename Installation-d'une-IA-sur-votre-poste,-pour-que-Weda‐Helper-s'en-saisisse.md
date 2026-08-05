@@ -79,7 +79,23 @@ cliquez sur le ">" du modèle sélectionné, et augmentez le "context length" à
 
 Cliquez sur "Developper" dans la colonne de gauche, puis cliquez sur "status : stopped" pour démarrer le serveur.
 
+<img width="392" height="45" alt="image" src="https://github.com/user-attachments/assets/d69b0d6a-ca0b-4a90-ba77-537184b4981e" />
+
 Cliquez sur "Serveur settings" et activez "CORS" *nécessaire pour que Weda-Helper ait le droit d’y accéder*
+
+Chargez votre modèle:
+<img width="130" height="59" alt="image" src="https://github.com/user-attachments/assets/4bbcd011-ba54-40c8-85b2-99b48a4ddffa" />
+
+Activez la modification des paramètres:
+<img width="412" height="55" alt="image" src="https://github.com/user-attachments/assets/c947773b-ffda-41ab-90fd-b4bc905a59e9" />
+
+Augmentez la longueur de contexte. Mais ATTENTION cela augmentera votre consommation de VRAM (GB). Il ne faut pas dépasser la valeur de votre carte graphique.
+<img width="855" height="334" alt="image" src="https://github.com/user-attachments/assets/64a68326-07c9-4029-8fdb-bde64159136b" />
+
+Tip: vous pouvez activer la quantization qui est un algorythme mathématique qui vous permettra de consommer moins de VRAM sans altérer trop les résultat de votre modèle. Ne descendez pas en dessous de Q8.
+<img width="846" height="155" alt="image" src="https://github.com/user-attachments/assets/c22190a8-652f-424a-badc-68627b39ce68" />
+
+Puis chargez le modèle.
 
 Facultatif mais recommandé : reportez la valeur du "context length" dans les options de Weda-Helper pour être averti en cas de dépassement potentiel.
 
