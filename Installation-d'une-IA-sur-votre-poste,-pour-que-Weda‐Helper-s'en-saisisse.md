@@ -32,9 +32,30 @@ Téléchargez LM Studio depuis le site officiel :
 
 https://lmstudio.ai/download
 
-et cliquez sur "Download LM Studio for x"
+et cliquez sur "Model seach" (dernière icone en bas à gauche)
+
+<img width="248" height="43" alt="image" src="https://github.com/user-attachments/assets/f79a3a0e-86f6-4dae-8e81-f97d5fa5feb5" />
+
+Choisissez un modèle:
+
+<img width="700" height="265" alt="image" src="https://github.com/user-attachments/assets/13dcff15-2c5c-4ed4-8eb2-f0182c019c56" />
+
+Les modèles Gemma 4 sont par exemple très efficients. NB: Le nombre de téléchargement est gage de popularité et probablement de qualité.
+
+Le nombre GB indiqué à droite doit être inférieur au nombre de GB de votre VRAM (carte graphique).
+
+<img width="1037" height="159" alt="image" src="https://github.com/user-attachments/assets/124227ed-a5bc-4049-a4f0-05ee783027c1" />
+
+Une icone verte dans la liste déroulante indique que le modèle devrait être compatible avec votre système.
+<img width="1006" height="427" alt="image" src="https://github.com/user-attachments/assets/ff617149-12aa-489e-ba13-ac348c6db691" />
+
+Téléchargez.
+
+<img width="252" height="78" alt="image" src="https://github.com/user-attachments/assets/a7cf4c43-49d7-45aa-9b5f-b3cc00a67dd9" />
 
 double-cliquez sur le fichier téléchargé et suivez les étapes de l'assistant d'installation.
+
+
 
 ---
 
