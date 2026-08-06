@@ -136,28 +136,9 @@ Cela signifie généralement que le modèle est trop gros pour votre ordinateur.
 
 Essayez un modèle plus petit (par exemple Qwen3 4B).
 
-Vous pouvez également mutualiser un gros ordinateur pour le cabinet médical entier. (ça c’est pour les geeks, ou alors demandez à votre assistance informatique de s’en occuper)
+Vous pouvez également mutualiser un gros ordinateur pour le cabinet médical entier. (ça c’est pour les geeks, ou alors demandez à votre assistance informatique de s’en occuper).
 
 Vous devrez activer dans LM studio dans les "Server Settings" l’option "Serve on Local Network" (sur le gros ordinateur)
-
-Et les autres ordinateurs devrons ouvrir un "pont" vers le gros ordinateur (Weda-Helper ne peut communiquer directement sur le réseau local) avec la commande powershell suivante :
-
-
-`netsh interface portproxy add v4tov4 listenaddress=127.0.0.1 listenport=1234 connectaddress=192.168.1.12 connectport=1234`
-
-listenaddress=127.0.0.1 : l'adresse locale sur laquelle le pont écoute — ici 127.0.0.1 (localhost), pour que Weda-Helper croie parler à un serveur local.
-listenport=1234 : le port local sur lequel le pont écoute — doit correspondre au port configuré dans les options de Weda-Helper (ex: 1234 pour LM Studio).
-connectaddress=192.168.1.12 : l'adresse IP du "gros ordinateur" sur le réseau local, celui qui héberge réellement le serveur d'IA.
-connectport=1234 : le port sur lequel le serveur d'IA écoute sur le gros ordinateur.
-
-
-pour vérifier que ça a fonctionné : 
-
-`netsh interface portproxy show v4tov4`
-
-pour supprimer le pont : 
-
-`netsh interface portproxy delete v4tov4 listenaddress=127.0.0.1 listenport=1234`
 
 Pensez à ouvrir le Pare-Feu sur le port partagé si nécessaire
 
