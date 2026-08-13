@@ -28,9 +28,15 @@ Avant de commencer, assurez-vous de disposer :
 
 # Étape 1 : Installer LM Studio
 
-Téléchargez LM Studio depuis le site officiel :
+Téléchargez LM Studio (et non pas LM Studio Bionic !) depuis le site officiel :
 
-https://lmstudio.ai/download
+<a href="https://lmstudio.ai/download" target="_blank" rel="noopener noreferrer">
+    Télécharger LM Studio
+</a>
+
+
+<img width="1057" height="927" alt="image" src="https://github.com/user-attachments/assets/d3e3c167-b2c5-43dc-9378-75a439282c4b" />
+
 
 Double-cliquez sur le fichier téléchargé et suivez les étapes de l'assistant d'installation.
 
