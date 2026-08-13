@@ -98,7 +98,7 @@ Augmentez le "context length" à 150 000 (si possible). *un dossier médical com
 Tip: vous pouvez activer la quantization qui est un algorithme mathématique qui vous permettra de consommer moins de VRAM sans altérer trop les résultat de votre modèle. Ne descendez pas en dessous de Q8.
 <img width="846" height="155" alt="image" src="https://github.com/user-attachments/assets/c22190a8-652f-424a-badc-68627b39ce68" />
 
-Puis chargez le modèle.
+Puis rechargez le modèle.
 
 Facultatif mais recommandé : reportez la valeur du "context length" dans les options de Weda-Helper pour être averti en cas de dépassement potentiel.
 
