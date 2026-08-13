@@ -48,7 +48,7 @@ Au premier lancement :
 2. Cliquez sur Get Started
 3. Cliquez sur "Dowload xxxxxx" pour télécharger le modèle recommandé automatiquement. (c’est un bon point de départ, vous pourrez toujours en choisir d’autre par la suite si nécessaire)
 
-OU dans LM studio cliquez sur "Model seach" (dernière icone en bas à gauche)
+OU dans LM studio cliquez sur "Model search" (dernière icone en bas à gauche)
 
 <img width="248" height="43" alt="image" src="https://github.com/user-attachments/assets/f79a3a0e-86f6-4dae-8e81-f97d5fa5feb5" />
 
