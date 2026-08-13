@@ -95,7 +95,7 @@ Augmentez la longueur de contexte. Mais ATTENTION cela augmentera votre consomma
 <img width="855" height="334" alt="image" src="https://github.com/user-attachments/assets/64a68326-07c9-4029-8fdb-bde64159136b" />
 Augmentez le "context length" à 150 000 (si possible). *un dossier médical complet à analyser peut faire facilement 65000 tokens, il vaut mieux être large. Mais plus votre requête sera grosse, plus le temps d’analyse peut être important si votre ordinateur n’est pas assez puissant*
 
-Tip: vous pouvez activer la quantization qui est un algorythme mathématique qui vous permettra de consommer moins de VRAM sans altérer trop les résultat de votre modèle. Ne descendez pas en dessous de Q8.
+Tip: vous pouvez activer la quantization qui est un algorithme mathématique qui vous permettra de consommer moins de VRAM sans altérer trop les résultat de votre modèle. Ne descendez pas en dessous de Q8.
 <img width="846" height="155" alt="image" src="https://github.com/user-attachments/assets/c22190a8-652f-424a-badc-68627b39ce68" />
 
 Puis chargez le modèle.
