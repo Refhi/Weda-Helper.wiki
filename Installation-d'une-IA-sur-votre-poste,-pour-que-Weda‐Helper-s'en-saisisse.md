@@ -77,6 +77,10 @@ Laissez "Turn on Developer Mode" inactif et "Start local LLM service on login" a
 
 cliquez sur "Continue to LM Studio"
 
+Dans LM Studio, activez CORS ici : 
+<img width="675" height="338" alt="image" src="https://github.com/user-attachments/assets/d70715b5-c811-4eab-add0-8e46aeb11805" />
+
+
 # Étape 3 : Chargez un modèle dans LM studio
 
 Cliquez sur "Developper" dans la colonne de gauche, puis cliquez sur "status : stopped" pour démarrer le serveur.
