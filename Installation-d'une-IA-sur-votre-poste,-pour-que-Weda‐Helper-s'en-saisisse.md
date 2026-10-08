@@ -122,7 +122,7 @@ Il existe un site pour vérifier quels modèles sont compatibles avec votre conf
 
 Bonne exploration !
 
-2 BIS - Utiliser une IA sur serveur HDS
+**## 2 BIS - Utiliser une IA sur serveur HDS**
 
 GPT-6.1 Sol sur Azure
 
