@@ -11,7 +11,7 @@ Ce wiki a pour objectif de centraliser toute la documentation, les guides et les
     - [Astuces et bonnes pratiques](./Astuces-et-bonnes-pratiques)
     - [Paramétrages avancés](./Param%C3%A9trages-avanc%C3%A9s)
     - [Installation d'une IA locale - PC puissant recommandé](./Installation-d'une-IA-sur-votre-poste,-pour-que-Weda%E2%80%90Helper-s'en-saisisse)
-    - [Utilisation d'une IA distante - /!\ serveur agréé données de santé INDISPENSABLE /!\](./ida-distante-serveur-hds)
+    - [Utilisation d'une IA distante - !!! serveur agréé données de santé INDISPENSABLE !!!](./ida-distante-serveur-hds)
 - Utilisateurs avancés & Beta-Testeurs :
     - [Bonnes pratiques pour demander de l’aide](./DemandeAide)
     - [Installation de la beta](./betaLink)
