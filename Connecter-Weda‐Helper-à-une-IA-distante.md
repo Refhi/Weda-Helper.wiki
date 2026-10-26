@@ -60,6 +60,11 @@ Si vous n'êtes pas certain de ce que vous faites, passez votre chemin.
    Dans https://ai.azure.com/, cliquez sur « Afficher les déploiements » puis « Déployer un modèle de base », tapez « gpt-5-mini » dans le champ de recherche, puis « Déployer » > « Paramètres par défaut ».
    Retournez sur l'accueil, puis notez la clé API, le point de terminaison OpenAI et le nom du modèle, que vous reporterez dans les options de Weda-Helper.
 
+Exemple : 
+<img width="705" height="395" alt="image" src="https://github.com/user-attachments/assets/4aa0e98a-bad6-46b4-8e08-9398415f14ff" />
+
+(ne pas laisser "auto" au niveau du nom du modèle)
+
    ⚠️ Ce premier modèle est non-HDS : il ne doit servir qu'à des dossiers-tests, **sans aucune donnée réelle**.
 
 4. **Déployer un modèle conforme HDS** (sous réserve que vous ayez signé le contrat HDS avec Azure)
