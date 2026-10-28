@@ -71,6 +71,33 @@ Exemple :
    Vous pouvez déployer gpt-6-luna (pour les petites tâches) et gpt-6-sol (pour les grosses tâches) en sélectionnant « Zone de données standard ». Vérifiez que cette zone garantit un traitement dans l'UE, ainsi que les conditions de rétention des données (surveillance des abus) et d'entraînement des modèles.
    Si un message d'erreur de quota apparaît, réessayez plus tard (un ou deux jours après)ou demandez une augmentation de quota.
 
+## Actualisation de votre registre RGPD
+
+Vous pouvez utiliser la formulation suivante :
+Utilisation d’Azure AI Foundry :
+
+- Finalité : aide à la rédaction médicale, structuration de comptes rendus, génération de courriers médicaux, synthèse documentaire et assistance aux tâches administratives et cliniques.
+
+- Base légale : intérêt légitime du responsable de traitement dans l’amélioration de l’efficacité des soins et de la qualité de la documentation médicale.
+
+- Données : données d’identité du patient, données administratives et données de santé strictement nécessaires à la réalisation de la tâche demandée.
+
+- Durée : aucune conservation intentionnelle par le cabinet. Conservation éventuelle selon les conditions techniques et réglementaires applicables au service Microsoft Azure.
+
+- Destinataires : Microsoft Azure AI Foundry (Data Zone Europe).
+
+- Localisation : traitement réalisé au sein de la zone Europe via Azure AI Foundry.
+
+- Sécurité :
+
+abonnement Azure Pay-As-You-Go ;
+traitement via Azure AI Foundry ;
+déploiement Data Zone Europe ;
+contrôle d’accès par authentification Microsoft ;
+chiffrement des données en transit ;
+absence de stockage médical dédié sur Azure par le cabinet ;
+journalisation et mesures de sécurité Azure conformément à la documentation Microsoft applicable.
+
 ## FAQ
 
 - « C'est vraiment HDS, Azure ? » : à vous de vérifier :)
