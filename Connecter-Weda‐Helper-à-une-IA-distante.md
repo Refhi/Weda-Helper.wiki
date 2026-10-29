@@ -71,6 +71,9 @@ Exemple :
    Vous pouvez déployer gpt-6-luna (pour les petites tâches) et gpt-6-sol (pour les grosses tâches) en sélectionnant « Zone de données standard ». Vérifiez que cette zone garantit un traitement dans l'UE, ainsi que les conditions de rétention des données (surveillance des abus) et d'entraînement des modèles.
    Si un message d'erreur de quota apparaît, réessayez plus tard (un ou deux jours après)ou demandez une augmentation de quota.
 
+5. **Contractualiser avec Azure**
+vous devez demander le contrat HDS avec Azure ici : https://azure.microsoft.com/fr-fr (dans le chat en bas à droite)
+
 ## Actualisation de votre registre RGPD
 
 Vous pouvez utiliser la formulation suivante :
